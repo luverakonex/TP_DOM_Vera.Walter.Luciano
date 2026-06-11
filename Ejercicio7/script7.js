@@ -11,12 +11,12 @@ btnGenerar.addEventListener("click", function () {
     const color = inpColor.value.trim();
 
 
-    if (nombre === "" || profesion === "") {
+    if (nombre==="" || profesion==="") {
         avisoP.textContent = "Por favor, complete ambos campos.";
         return;
     }
     
-    avisoP.textContent = ""; 
+    avisoP.textContent =""; 
 
     const tarjeta = document.createElement("div");
     tarjeta.style.border = "4px solid " + color;
